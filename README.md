@@ -97,7 +97,6 @@ y_test_clf  = pd.read_csv("telco_classification_ready/y_test.csv").squeeze()
 print("=== Classification Variables Loaded ===")
 print(f"X_train_clf: {X_train_clf.shape} | y_train_clf: {y_train_clf.shape}")
 print(f"X_test_clf:  {X_test_clf.shape}  | y_test_clf:  {y_test_clf.shape}")
-print(f"Missing values: {X_train_clf.isnull().sum().sum() + X_test_clf.isnull().sum().sum()}")
 ```
 
 ### Regression
@@ -113,7 +112,6 @@ y_test_reg  = pd.read_csv("telco_regression_ready/y_test.csv").squeeze()
 print("=== Regression Variables Loaded ===")
 print(f"X_train_reg: {X_train_reg.shape} | y_train_reg: {y_train_reg.shape}")
 print(f"X_test_reg:  {X_test_reg.shape}  | y_test_reg:  {y_test_reg.shape}")
-print(f"Missing values: {X_train_reg.isnull().sum().sum() + X_test_reg.isnull().sum().sum()}")
 ```
 
 ## Next Steps
